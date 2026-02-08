@@ -1,0 +1,22 @@
+[package]
+name = "rat-text"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+fern = "0.7.1"
+log = "0.4.29"
+markdown = "1.0.0"
+rat-event = "2.0.4"
+rat-focus = "2.0.2"
+rat-salsa = { version = "4.0.2", features = [ "async",
+             "dialog",
+             "dialog_widgets",
+             "rat-widget",
+             "try_as_traits"] }
+rat-theme4 = "4.5.2"
+rat-widget = "3.1.1"
+ratatui = "0.30.0"
+ratatui-core = "0.1.0"
+ratatui-crossterm = "0.1.0"
